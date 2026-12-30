@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Cfamiliaris.UCSC.canFam3_1.4.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "BSgenome.Cfamiliaris.UCSC.canFam3",
+  "source_ver": "src/contrib/BSgenome.Cfamiliaris.UCSC.canFam3_1.4.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Cfamiliaris.UCSC.canFam3_1.4.0.tar.gz",
+  "version": "1.4.0"
+}
